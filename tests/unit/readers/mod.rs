@@ -1,0 +1,13 @@
+mod andi_export;
+mod bruker_cleaning;
+mod bruker_nmr;
+mod goldens;
+mod ir_uv_cleaning;
+mod jcamp_nmr_2d_export;
+mod jcamp_nmr_export;
+mod jcamp_spectrum_export;
+mod masshunter_cleaning;
+mod mnova_cleaning;
+mod proptests;
+mod waters_cleaning;
+mod waters_uv;
